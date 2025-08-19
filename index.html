@@ -1,34 +1,19 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Play Minecraft Online</title>
-  <style>
-    body {
-      margin: 0;
-      background-color: #000;
-      display: flex;
-      flex-direction: column;
-      height: 100vh;
+{
+  "format_version": 2,
+  "header": {
+    "description": "Example behavior pack",
+    "name": "ExampleScriptPack",
+    "uuid": "123e4567-e89b-12d3-a456-426614174000",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 17, 0]
+  },
+  "modules": [
+    {
+      "type": "scripting",
+      "uuid": "223e4567-e89b-12d3-a456-426614174000",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
     }
-    iframe {
-      flex: 1;
-      border: none;
-      width: 100%;
-    }
-    header {
-      background-color: #333;
-      color: white;
-      text-align: center;
-      padding: 10px;
-      font-family: sans-serif;
-    }
-  </style>
-</head>
-<body>
-  <header>
-    <h1>🎮 Play Minecraft Classic Online</h1>
-  </header>
-  <iframe src="https://classic.minecraft.net/" allowfullscreen></iframe>
-</body>
-</html>
+  ],
+  "dependencies": []
+}
